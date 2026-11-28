@@ -34,7 +34,7 @@ interface is in Spanish; contributor documentation is in English.
 - Natural filenames preserving spaces and Unicode characters.
 - MIT-licensed original code and icon. yt-dlp and FFmpeg remain external dependencies.
 
-![Interfaz de Media Downloader GTK 1.1.0](docs/images/main-window.png)
+![Media Downloader GTK 1.1.0 descargando el video oficial de Choosin’ Texas, de Ella Langley, en formato MP4](docs/images/main-window.png)
 
 ## Requirements
 
